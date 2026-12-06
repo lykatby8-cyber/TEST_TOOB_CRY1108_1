@@ -1,334 +1,358 @@
 {
   "watch": {
-    "ETH-SWAP-USDT": {
-      "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
+    "SOL-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 6
+      "best_score": 5
+    },
+    "XRP-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 4
     },
     "BNB-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 5.0
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6
     },
     "STRK-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 4
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 4.0
     },
     "HYPE-SWAP-USDT": {
       "first_seen": 1796560248.29324,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 5.0
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 5
     },
     "EVAA-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
       "best_score": 3
     },
     "ADA-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 4
-    },
-    "AAVE-SWAP-USDT": {
-      "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 6
+      "best_score": 5
     },
     "1000PEPE-SWAP-USDT": {
       "first_seen": 1796560248.29324,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 5.0
     },
-    "NEAR-SWAP-USDT": {
-      "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 4.0
-    },
-    "AVAX-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+    "AAVE-SWAP-USDT": {
+      "first_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 4
-    },
-    "POWER-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 5.0
+      "best_score": 6.0
     },
     "ZEC-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 3
+      "best_score": 5
     },
     "ALGO-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 3
     },
     "BTW-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 4
+      "best_score": 4.0
     },
     "1000XEC-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 5
+      "best_score": 6
     },
     "SUI-SWAP-USDT": {
       "first_seen": 1796560248.29324,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
       "best_score": 7.0
     },
     "APT-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 5
+    },
+    "PIEVERSE-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 4
+      "best_score": 3
     },
     "QNT-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
       "best_score": 6.0
     },
     "HBAR-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 6
+      "best_score": 6.0
     },
     "UNI-SWAP-USDT": {
       "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 4
+    },
+    "BCH-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 4.0
+      "best_score": 5
     },
     "WLD-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 6
-    },
-    "FIGHT-SWAP-USDT": {
-      "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 4
-    },
-    "INJ-SWAP-USDT": {
-      "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 4.0
+      "best_score": 6.0
     },
     "WOO-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 4
-    },
-    "MEME-SWAP-USDT": {
-      "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 5
-    },
-    "LTC-SWAP-USDT": {
-      "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 6.0
+      "best_score": 4
     },
     "XMR-SWAP-USDT": {
       "first_seen": 1796547250.4167495,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 5.0
+    },
+    "MEME-SWAP-USDT": {
+      "first_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 5.0
+    },
+    "LTC-SWAP-USDT": {
+      "first_seen": 1796567354.8391805,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6.0
     },
     "TAO-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
       "best_score": 5.0
-    },
-    "TRUMP-SWAP-USDT": {
-      "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 3
     },
     "ARB-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
       "best_score": 4
     },
-    "AVAAI-SWAP-USDT": {
-      "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
+    "TRUMP-SWAP-USDT": {
+      "first_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 3
+    },
+    "LINK-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
       "best_score": 5
     },
-    "WLFI-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 5.0
-    },
     "BULLA-SWAP-USDT": {
       "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 3
-    },
-    "O1-SWAP-USDT": {
-      "first_seen": 1796560248.29324,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 4
     },
-    "TRX-SWAP-USDT": {
-      "first_seen": 1796553669.5039,
-      "last_seen": 1796579532.1774118,
+    "XPL-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 3
+    },
+    "WLFI-SWAP-USDT": {
+      "first_seen": 1796573602.9580085,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 5.0
     },
-    "ZK-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+    "TRX-SWAP-USDT": {
+      "first_seen": 1796553669.5039,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 6.0
+      "best_score": 5.0
+    },
+    "FIL-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 6
     },
     "TON-SWAP-USDT": {
       "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 6.0
+    },
+    "DASH-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 6
+      "best_score": 4
     },
-    "ESPORTS-SWAP-USDT": {
+    "ZK-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 5.0
-    },
-    "UAI-SWAP-USDT": {
-      "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 3
+      "best_score": 6.0
     },
     "JELLYJELLY-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
       "best_score": 7.0
     },
     "MORPHO-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
       "best_score": 5
     },
     "BLESS-SWAP-USDT": {
       "first_seen": 1796564456.2318292,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
-      "best_score": 4.0
-    },
-    "RIVER-SWAP-USDT": {
-      "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
       "best_score": 4
     },
     "1000SHIB-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 6
-    },
-    "PAXG-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 6
-    },
-    "PROM-SWAP-USDT": {
-      "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 5
-    },
-    "AKE-SWAP-USDT": {
-      "first_seen": 1796576763.567391,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 4
-    },
-    "ZRO-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
-      "best_score": 5.0
-    },
-    "ASTER-SWAP-USDT": {
-      "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 6
-    },
-    "LDO-SWAP-USDT": {
-      "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 4.0
-    },
-    "EIGEN-SWAP-USDT": {
-      "first_seen": 1796560248.29324,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 6.0
     },
+    "DOT-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 5
+    },
+    "LIT2-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 4
+    },
+    "AKE-SWAP-USDT": {
+      "first_seen": 1796576763.567391,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 5
+    },
+    "PAXG-SWAP-USDT": {
+      "first_seen": 1796573602.9580085,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6
+    },
+    "ZRO-SWAP-USDT": {
+      "first_seen": 1796573602.9580085,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6
+    },
+    "IDOL-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 4
+    },
+    "MAGIC-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 5
+    },
+    "LDO-SWAP-USDT": {
+      "first_seen": 1796567354.8391805,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 4
+    },
+    "EUL-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 4
+    },
+    "EIGEN-SWAP-USDT": {
+      "first_seen": 1796560248.29324,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6.0
+    },
+    "COMP-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 4
+    },
     "BIGTIME-SWAP-USDT": {
       "first_seen": 1796570400.6651595,
-      "last_seen": 1796579532.1774118,
-      "direction": "LONG",
-      "best_score": 6
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 6.0
     },
     "ICP-SWAP-USDT": {
       "first_seen": 1796567354.8391805,
-      "last_seen": 1796579532.1774118,
-      "direction": "SHORT",
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
       "best_score": 7.0
+    },
+    "CRV-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 5
+    },
+    "MET-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "LONG",
+      "best_score": 5
     },
     "ESP-SWAP-USDT": {
       "first_seen": 1796579532.1774118,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "SHORT",
       "best_score": 4
     },
+    "ARX-SWAP-USDT": {
+      "first_seen": 1796582177.625918,
+      "last_seen": 1796582177.625918,
+      "direction": "SHORT",
+      "best_score": 3
+    },
     "BAT-SWAP-USDT": {
       "first_seen": 1796573602.9580085,
-      "last_seen": 1796579532.1774118,
+      "last_seen": 1796582177.625918,
       "direction": "LONG",
-      "best_score": 4
+      "best_score": 6
     }
   },
   "last_alert": {
@@ -364,7 +388,7 @@
     "FIL-SWAP-USDT": 1796570400.6651595,
     "VVV-SWAP-USDT": 1796463162.8702593,
     "BTW-SWAP-USDT": 1796070560.1375964,
-    "PAXG-SWAP-USDT": 1796567354.8391805,
+    "PAXG-SWAP-USDT": 1796582177.625918,
     "TRX-SWAP-USDT": 1796573602.9580085,
     "ICP-SWAP-USDT": 1796573602.9580085,
     "BR-SWAP-USDT": 1795401736.0470088,
@@ -372,7 +396,7 @@
     "ADA-SWAP-USDT": 1796532587.9098463,
     "AAVE-SWAP-USDT": 1796550377.5638793,
     "EVAA-SWAP-USDT": 1796539489.584844,
-    "ZEC-SWAP-USDT": 1796550377.5638793,
+    "ZEC-SWAP-USDT": 1796582177.625918,
     "SUI-SWAP-USDT": 1796579532.1774118,
     "ENSO-SWAP-USDT": 1795469387.858635,
     "BREV-SWAP-USDT": 1795337703.8412871,
@@ -391,11 +415,11 @@
     "IDOL-SWAP-USDT": 1796525353.669947,
     "KERNEL-SWAP-USDT": 1795367552.4446223,
     "RARE-SWAP-USDT": 1796436145.3056855,
-    "AKE-SWAP-USDT": 1796246821.5740943,
-    "BAT-SWAP-USDT": 1796567354.8391805,
+    "AKE-SWAP-USDT": 1796582177.625918,
+    "BAT-SWAP-USDT": 1796582177.625918,
     "PENGU-SWAP-USDT": 1796532587.9098463,
     "ONDO-SWAP-USDT": 1796570400.6651595,
-    "ZRO-SWAP-USDT": 1796532587.9098463,
+    "ZRO-SWAP-USDT": 1796582177.625918,
     "LIT2-SWAP-USDT": 1796567354.8391805,
     "ETHFI-SWAP-USDT": 1795762262.4611228,
     "XMR-SWAP-USDT": 1796556917.8753424,
@@ -508,89 +532,90 @@
     "ZEREBRO-SWAP-USDT": 1796525353.669947,
     "POWER-SWAP-USDT": 1796567354.8391805,
     "JELLYJELLY-SWAP-USDT": 1796573602.9580085,
-    "EIGEN-SWAP-USDT": 1796573602.9580085
+    "EIGEN-SWAP-USDT": 1796573602.9580085,
+    "1000XEC-SWAP-USDT": 1796582177.625918
   },
   "last_oi": {
-    "BTC-SWAP-USDT": 46222.819762,
-    "ETH-SWAP-USDT": 1046080.43322,
-    "SOL-SWAP-USDT": 10936457.388,
-    "XRP-SWAP-USDT": 231470803.41,
-    "BNB-SWAP-USDT": 142133.3932,
-    "DOGE-SWAP-USDT": 1384089509.65,
-    "HYPE-SWAP-USDT": 591944.024,
-    "ADA-SWAP-USDT": 184897492.8,
+    "BTC-SWAP-USDT": 45661.3859,
+    "ETH-SWAP-USDT": 1029684.7126,
+    "SOL-SWAP-USDT": 11121680.103,
+    "XRP-SWAP-USDT": 228913827.818,
+    "BNB-SWAP-USDT": 144164.6998,
+    "DOGE-SWAP-USDT": 1323546210.8,
+    "HYPE-SWAP-USDT": 559724.23,
+    "ADA-SWAP-USDT": 177008211.61,
     "DODOX-SWAP-USDT": 32672811.5,
-    "AVAX-SWAP-USDT": 2934902.62,
-    "BLESS-SWAP-USDT": 145069734.5,
-    "AAVE-SWAP-USDT": 255222.17,
-    "NEAR-SWAP-USDT": 6333008.6,
-    "ZEC-SWAP-USDT": 19302.2728,
-    "EVAA-SWAP-USDT": 51296525.52,
+    "AVAX-SWAP-USDT": 2875642.0,
+    "BLESS-SWAP-USDT": 145674753.48,
+    "AAVE-SWAP-USDT": 253858.36,
+    "NEAR-SWAP-USDT": 5998325.0,
+    "ZEC-SWAP-USDT": 19599.5714,
+    "EVAA-SWAP-USDT": 50022704.417,
     "SPCX-SWAP-USDT": 19396.099,
     "RARE-SWAP-USDT": 145720859.15,
-    "1000PEPE-SWAP-USDT": 6052177567.2,
-    "UNI-SWAP-USDT": 1380365.6,
-    "QNT-SWAP-USDT": 60955.149,
+    "1000PEPE-SWAP-USDT": 6265548869.71,
+    "UNI-SWAP-USDT": 1341442.52,
+    "QNT-SWAP-USDT": 57923.11,
     "SNDK-SWAP-USDT": 25908.1625,
-    "SUI-SWAP-USDT": 14566832.464,
-    "PIEVERSE-SWAP-USDT": 2224361.7,
-    "AKE-SWAP-USDT": 3885378162.6,
-    "ENA-SWAP-USDT": 72741236.6,
+    "SUI-SWAP-USDT": 13773624.109,
+    "PIEVERSE-SWAP-USDT": 2161913.25,
+    "AKE-SWAP-USDT": 3907177522.76,
+    "ENA-SWAP-USDT": 66284973.1,
     "MMT-SWAP-USDT": 12206739.2,
-    "IDOL-SWAP-USDT": 65152907.29,
-    "APT-SWAP-USDT": 22335169.64,
-    "WLD-SWAP-USDT": 26373145.4,
-    "TON-SWAP-USDT": 3239331.614,
-    "PUMP2-SWAP-USDT": 1717056224.8,
+    "IDOL-SWAP-USDT": 64911655.8,
+    "APT-SWAP-USDT": 22490302.162,
+    "WLD-SWAP-USDT": 24519794.0,
+    "TON-SWAP-USDT": 3320641.219,
+    "PUMP2-SWAP-USDT": 1689795022.1,
     "SKHY-SWAP-USDT": 15574.317,
     "ENSO-SWAP-USDT": 2828977.465,
-    "TAO-SWAP-USDT": 28050.1156,
-    "DASH-SWAP-USDT": 97146.24609,
-    "INJ-SWAP-USDT": 911776.019,
-    "FIL-SWAP-USDT": 6423480.74,
-    "LTC-SWAP-USDT": 139968.14989,
+    "TAO-SWAP-USDT": 27862.6452,
+    "DASH-SWAP-USDT": 86139.26436,
+    "INJ-SWAP-USDT": 903415.682,
+    "FIL-SWAP-USDT": 6463012.6,
+    "LTC-SWAP-USDT": 135497.3513,
     "KERNEL-SWAP-USDT": 22884948.0,
-    "VVV-SWAP-USDT": 118436.8745,
-    "TRUMP-SWAP-USDT": 5490427.109,
-    "BCH-SWAP-USDT": 30730.7384,
-    "XMR-SWAP-USDT": 15595.89869,
-    "BTW-SWAP-USDT": 4218780.5,
+    "VVV-SWAP-USDT": 114124.9909,
+    "TRUMP-SWAP-USDT": 5235016.371,
+    "BCH-SWAP-USDT": 30163.9545,
+    "XMR-SWAP-USDT": 15511.3179,
+    "BTW-SWAP-USDT": 3965166.47,
     "HOT-SWAP-USDT": 2673718588.2,
-    "LINK-SWAP-USDT": 527028.303,
-    "PAXG-SWAP-USDT": 560.1571,
+    "LINK-SWAP-USDT": 543776.3308,
+    "PAXG-SWAP-USDT": 565.57339,
     "CYBER-SWAP-USDT": 5126497.395,
-    "LIT2-SWAP-USDT": 891457.14,
+    "LIT2-SWAP-USDT": 864409.8,
     "BARD-SWAP-USDT": 7854153.73,
     "AMD-SWAP-USDT": 3683.1475,
     "ELSA-SWAP-USDT": 8217626.24,
-    "ARB-SWAP-USDT": 38174078.036,
-    "ASTER-SWAP-USDT": 4056416.22,
-    "ONDO-SWAP-USDT": 9917364.84,
-    "XLM-SWAP-USDT": 36105896.18,
+    "ARB-SWAP-USDT": 36998833.064,
+    "ASTER-SWAP-USDT": 3897046.0,
+    "ONDO-SWAP-USDT": 9850920.4,
+    "XLM-SWAP-USDT": 34918951.7,
     "SKYAI-SWAP-USDT": 47490509.6,
-    "1000SHIB-SWAP-USDT": 638172507.7,
-    "TRX-SWAP-USDT": 10891593.98,
-    "DOT-SWAP-USDT": 3748673.993,
-    "BAT-SWAP-USDT": 18223761.734,
+    "1000SHIB-SWAP-USDT": 602526648.61,
+    "TRX-SWAP-USDT": 10791379.21,
+    "DOT-SWAP-USDT": 3538735.833,
+    "BAT-SWAP-USDT": 18430662.852,
     "ICNT-SWAP-USDT": 3725385.3,
     "JCT-SWAP-USDT": 1791664295.8,
-    "LDO-SWAP-USDT": 7881011.05,
-    "FET-SWAP-USDT": 16943958.22,
-    "HBAR-SWAP-USDT": 122760771.95,
-    "PROM-SWAP-USDT": 413470.983,
-    "ZRO-SWAP-USDT": 2247140.285,
+    "LDO-SWAP-USDT": 7644453.1,
+    "FET-SWAP-USDT": 16111006.75,
+    "HBAR-SWAP-USDT": 113225303.1,
+    "PROM-SWAP-USDT": 417089.78,
+    "ZRO-SWAP-USDT": 2289963.315,
     "IRYS-SWAP-USDT": 60531525.25,
-    "ICP-SWAP-USDT": 820691.35,
+    "ICP-SWAP-USDT": 798222.91,
     "ORCA-SWAP-USDT": 772133.07,
-    "WOO-SWAP-USDT": 509637150.0,
+    "WOO-SWAP-USDT": 521299719.0,
     "YB-SWAP-USDT": 18315754.65,
     "PENGU-SWAP-USDT": 313530773.0,
-    "XPL-SWAP-USDT": 126480997.38,
-    "CRV-SWAP-USDT": 9037414.31,
+    "XPL-SWAP-USDT": 120666910.4,
+    "CRV-SWAP-USDT": 9154628.49,
     "PLUME-SWAP-USDT": 138090734.2,
     "SAND-SWAP-USDT": 27092938.0,
     "BR-SWAP-USDT": 2168631.6,
-    "WLFI-SWAP-USDT": 409882183.7,
+    "WLFI-SWAP-USDT": 415394920.69,
     "CAPAPP-SWAP-USDT": 9418757.6,
     "BREV-SWAP-USDT": 15653858.2,
     "ETHFI-SWAP-USDT": 3685023.0,
@@ -598,7 +623,7 @@
     "INIT-SWAP-USDT": 13919722.5,
     "USELESS-SWAP-USDT": 13541214.29,
     "ARIA-SWAP-USDT": 4944950.0,
-    "BULLA-SWAP-USDT": 473060867.31,
+    "BULLA-SWAP-USDT": 487745421.74,
     "AIGENSYN-SWAP-USDT": 50318062.5,
     "NAORIS-SWAP-USDT": 29628305.67,
     "NIGHT-SWAP-USDT": 20420354.5,
@@ -617,10 +642,10 @@
     "SKY-SWAP-USDT": 16314232.56,
     "LSK-SWAP-USDT": 6346986.3,
     "MUBARAK-SWAP-USDT": 38969685.95,
-    "MORPHO-SWAP-USDT": 1668414.6,
+    "MORPHO-SWAP-USDT": 1702353.16,
     "CBRS-SWAP-USDT": 16091.973,
-    "AVAAI-SWAP-USDT": 452938960.16,
-    "ALGO-SWAP-USDT": 97508653.745,
+    "AVAAI-SWAP-USDT": 496905384.6,
+    "ALGO-SWAP-USDT": 94551294.87,
     "BMNR-SWAP-USDT": 116453.57,
     "CYS-SWAP-USDT": 17180153.15,
     "INX-SWAP-USDT": 111680918.8,
@@ -634,7 +659,7 @@
     "GUA-SWAP-USDT": 18757694.3,
     "OPG-SWAP-USDT": 4617257.8,
     "ONG-SWAP-USDT": 13755350.2,
-    "BIGTIME-SWAP-USDT": 330243205.1,
+    "BIGTIME-SWAP-USDT": 326968077.0,
     "WAXP-SWAP-USDT": 198445586.0,
     "MANTRA-SWAP-USDT": 244431421.7,
     "SSV-SWAP-USDT": 676833.511,
@@ -654,11 +679,11 @@
     "THE-SWAP-USDT": 37765984.65,
     "HEI-SWAP-USDT": 17173246.618,
     "TLM-SWAP-USDT": 1039016358.3,
-    "MAGIC-SWAP-USDT": 22813577.189,
+    "MAGIC-SWAP-USDT": 21747799.657,
     "ROBO-SWAP-USDT": 304525840.5,
     "TAG-SWAP-USDT": 1346998862.5,
     "LAB-SWAP-USDT": 33973143.34,
-    "O1-SWAP-USDT": 3184562.05,
+    "O1-SWAP-USDT": 3088668.3,
     "SENT-SWAP-USDT": 31363948.95,
     "RIF-SWAP-USDT": 27241782.59,
     "PARTI-SWAP-USDT": 34967979.5,
@@ -668,17 +693,17 @@
     "WCT-SWAP-USDT": 33026541.93,
     "XAI-SWAP-USDT": 104491941.2,
     "GRVT-SWAP-USDT": 9849326.2,
-    "FIGHT-SWAP-USDT": 235356406.71,
-    "ESP-SWAP-USDT": 12345039.6,
+    "FIGHT-SWAP-USDT": 232191263.7,
+    "ESP-SWAP-USDT": 12149663.68,
     "SPACE-SWAP-USDT": 149267083.65,
     "BICO-SWAP-USDT": 87282192.65,
-    "STRK-SWAP-USDT": 996750056.076,
-    "EUL-SWAP-USDT": 1909163.915,
+    "STRK-SWAP-USDT": 981197075.76,
+    "EUL-SWAP-USDT": 1829306.016,
     "CASHCAT-SWAP-USDT": 16324923.4,
     "SWARMS-SWAP-USDT": 110645451.1,
     "RE-SWAP-USDT": 4874304.9,
     "VANA-SWAP-USDT": 1278515.51,
-    "RIVER-SWAP-USDT": 4094488.793,
+    "RIVER-SWAP-USDT": 4030111.65,
     "QTUM-SWAP-USDT": 917440.15,
     "AGT-SWAP-USDT": 59210994.25,
     "LIGHT-SWAP-USDT": 3934467.3,
@@ -686,25 +711,26 @@
     "MYX-SWAP-USDT": 23076582.9,
     "HANA-SWAP-USDT": 40826377.7,
     "COAI-SWAP-USDT": 1754288.32,
-    "MEME-SWAP-USDT": 10369384510.24,
+    "MEME-SWAP-USDT": 10191040354.5,
     "ID2-SWAP-USDT": 60404804.65,
     "1000BONK-SWAP-USDT": 673678931.14,
-    "EIGEN-SWAP-USDT": 19470445.23,
+    "EIGEN-SWAP-USDT": 20036328.11,
     "APE-SWAP-USDT": 34785030.3,
     "BILL-SWAP-USDT": 252305198.7,
     "DOGS-SWAP-USDT": 47134102990.3,
-    "CKB-SWAP-USDT": 40297563783.7,
+    "CKB-SWAP-USDT": 38279047840.2,
     "OKB-SWAP-USDT": 15104.9827,
     "STABLE-SWAP-USDT": 47715759.1,
     "ACT-SWAP-USDT": 110537718.86,
-    "COMP-SWAP-USDT": 123906.2986,
-    "UAI-SWAP-USDT": 71557330.3,
+    "COMP-SWAP-USDT": 116232.78269,
+    "UAI-SWAP-USDT": 67822989.6,
     "ZEREBRO-SWAP-USDT": 48638916.1,
-    "ZK-SWAP-USDT": 406355931.03,
-    "POWER-SWAP-USDT": 139886097.5,
-    "1000XEC-SWAP-USDT": 1752542706.86,
-    "JELLYJELLY-SWAP-USDT": 54456922.1,
-    "ESPORTS-SWAP-USDT": 254642462.7,
-    "MET-SWAP-USDT": 7230216.94
+    "ZK-SWAP-USDT": 397052917.19,
+    "POWER-SWAP-USDT": 157648733.8,
+    "1000XEC-SWAP-USDT": 1825946158.89,
+    "JELLYJELLY-SWAP-USDT": 61044736.63,
+    "ESPORTS-SWAP-USDT": 269827941.9,
+    "MET-SWAP-USDT": 7270586.0,
+    "ARX-SWAP-USDT": 5954668.79
   }
 }
